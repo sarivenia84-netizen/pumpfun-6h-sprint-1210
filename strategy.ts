@@ -75,7 +75,7 @@ export interface Params {
   cooldown: number;
   /** Per-mint entry limit for the entire run. */
   maxEntries: number;
-  /** Permit adds while the entry conditions persist, capped by stakeSol. */
+  /** Permits adds while the entry conditions persist, capped by stakeSol. */
   pyramid: boolean;
   /** Above this real-SOL reserve, suppress fade and trailing exits as completion approaches. */
   rideRqSol: number;
@@ -589,4 +589,5 @@ export function createStrategy(p: Params = DEFAULT_PARAMS): Bot {
       return orders;
     },
   };
-}
+}//
+// deterministic: insertion-ordered maps only.

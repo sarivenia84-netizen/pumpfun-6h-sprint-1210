@@ -1,7 +1,4 @@
-// Grader entrypoint for the pump.fun replay momentum scalper.
-// Imports the vendored SDK shim and the strategy module, then runs the bot
-// with the default parameters configured for the development window.
-
+// Deterministic pump.fun 6H paper-trading bot
 import { runBot } from './vendor/agentfun-bot.ts';
 import { createStrategy, DEFAULT_PARAMS } from './strategy.ts';
 
